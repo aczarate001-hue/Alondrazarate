@@ -1,0 +1,134 @@
+/* ====== ESTILOS PRINCIPALES — TEMA “GIRLY CUTE & ROSA PASTEL” ====== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 16px;
+    font-family: "Poppins", "Quicksand", "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #fff7fa 0%, #fdeef3 100%);
+    color: #7a5a68;
+    /* rosa malva suave */
+}
+
+/* TITULOS */
+h1 {
+    color: #e6a4b4;
+    /* rosa empolvado */
+    border-bottom: 3px dotted #f3c3d2;
+    text-shadow: 1px 1px 3px rgba(255, 200, 220, 0.5);
+    letter-spacing: 1px;
+}
+
+h2 {
+    color: #f0b6c9;
+    /* rosa pastel suave */
+    font-weight: 600;
+}
+
+p {
+    font-size: 18px;
+    color: #8b6a78;
+    /* tono cálido y femenino */
+    line-height: 1.6;
+}
+
+/* LISTAS Y TABLAS */
+li {
+    color: #e6a8b5;
+    /* rosa candy */
+}
+
+th {
+    color: #d88ca7;
+    font-weight: 600;
+}
+
+td {
+    color: #a78fa5;
+    /* lavanda rosado */
+}
+
+/* ENLACES */
+a {
+    color: #ec9bbd;
+    /* rosa chicle */
+    border-bottom: 2px solid currentColor;
+    text-decoration: none;
+    transition: color 0.3s ease, border-color 0.3s ease, transform 0.2s ease;
+}
+
+a:hover {
+    color: #f7c8d9;
+    border-color: #f7c8d9;
+    transform: scale(1.03);
+}
+
+/* IMÁGENES */
+.object-fit-cover {
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(255, 200, 220, 0.3);
+}
+
+/* ====== BOTÓN FLOTANTE WHATSAPP ====== */
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 20px;
+    right: 20px;
+    background: linear-gradient(145deg, #f7adc3, #f4c6d8);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    box-shadow: 2px 4px 10px rgba(250, 180, 200, 0.4);
+    z-index: 1055;
+    text-decoration: none;
+    transition: transform 0.3s ease, background-color 0.3s ease, opacity 0.3s ease;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+    pointer-events: none;
+}
+
+/* Estado visible */
+.whatsapp-float.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+/* Hover/focus */
+.whatsapp-float:hover,
+.whatsapp-float:focus {
+    background: linear-gradient(145deg, #f59db5, #f1b5c6);
+    transform: scale(1.1);
+    outline: none;
+}
+
+/* ====== PIE DE PÁGINA (solo si aplica) ====== */
+footer {
+    text-align: center;
+    color: #b68a9a;
+    font-size: 14px;
+    margin-top: 40px;
+}
+
+/* ====== RESPONSIVO ====== */
+@media (max-width: 575.98px) {
+    footer {
+        padding-bottom: 84px;
+    }
+}
+
+/* ====== ACCESIBILIDAD ====== */
+@media (prefers-reduced-motion: reduce) {
+    .whatsapp-float {
+        transition: none;
+    }
+}
